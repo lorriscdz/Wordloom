@@ -176,4 +176,4 @@ MIT, see [LICENSE](LICENSE).
 
 ---
 
-[GitHub](https://github.com/lorris02) • [Portfolio](https://jonathanilori.com/) • [Email](mailto:ilorijonathan947@gmail.com)
+[GitHub](https://github.com/lorriscdz) • [Portfolio](https://jonathanilori.com/) • [Email](mailto:ilorijonathan947@gmail.com)
